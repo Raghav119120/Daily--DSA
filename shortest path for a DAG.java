@@ -1,4 +1,4 @@
-//GFG
+//GFG t.c and s.c are O(N+M) or O(V+E)
 class Solution {
     static class Pair {
         int node;
